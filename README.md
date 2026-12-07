@@ -1,3 +1,4 @@
+## 动漫擦边截图拼图
 > **仓库结构**：`main` 分支就是 `/workspace/anime` 的完整原目录（脚本、原始截图、
 > 全部中间产物、实验记录、`models/`），文件直接放在仓库根目录。
 > 对话网页版存档单独放在 **`gh-pages` 分支**：https://map9876.github.io/Anime-screenshot-collage/
